@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus 60 anos - Rosangela Coelho Rodrigues</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        body { 
+            margin: 0; 
+            font-family: 'Cormorant Garamond', 'Georgia', serif; 
+            font-style: italic;
+            color: #990011;
+            line-height: 1.6; 
+        }
+
+        /* Configuração do Banner */
+        .banner-container {
+            width: 100%;
+            position: relative; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #e3ede6;
+        }
+
+        .banner-img {
+            width: 100%;
+            height: auto; 
+            display: block;
+        }
+
+        .banner-texto {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            position: absolute;
+            top: 30%; 
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: #990011; 
+            padding: 20px;
+            width: 95%; 
+            max-width: 1000px;
+            box-sizing: border-box;
+        }
+        
+        .banner-texto h1 { 
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 5.5vw; 
+            font-weight: 400; 
+            margin: 10px 0; 
+            line-height: 1.1;
+            white-space: nowrap; 
+        }
+        .banner-texto p { 
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 3.1vw; 
+            margin: 0;
+        }
+        
+        .nome-assinatura {
+            margin-top: 15px !important;
+            white-space: nowrap; 
+        }
+
+        /* Configuração da seção central */
+        .secao-convite {
+            padding: 80px 5%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-color: #ffffff;
+        }
+        
+        .container-texto-vertical {
+            max-width: 800px; 
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 50px; 
+        }
+
+        .container-texto-vertical h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 3.5rem; 
+            font-weight: 400;
+            margin: 0;
+            line-height: 1.5;
+            color: #990011; 
+        }
+        
+        /* Configuração da seção de local */
+        .secao { 
+            padding: 120px 5%; 
+            text-align: center; 
+            background-color: #fcece9;
+        }
+        
+        .grid-duplo { 
+            display: flex; 
+            justify-content: space-around; 
+            flex-wrap: wrap; 
+            gap: 60px; 
+        }
+
+        .rotulo-superior {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 2.0rem; 
+            font-weight: 400;
+            text-transform: capitalize;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            color: #000000;
+        }
+
+        .texto-principal-grande {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 2.7rem; 
+            font-weight: 400;
+            margin: 0;
+            line-height: 1.2;
+            color: #990011; 
+        }
+
+        .secao .grid-duplo h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.75rem; 
+            font-weight: 400;
+            margin: 15px 0 0 0;
+            color: #990011; 
+        }
+
+        .mapa-container {
+            margin-top: 25px;
+            width: 100%;
+            max-width: 500px;
+            display: inline-block;
+        }
+        .mapa-container iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        /* Nova seção formulário */
+        .secao-formulario {
+            padding: 80px 5%;
+            text-align: center;
+            background-color: #ffffff;
+        }
+
+        .formulario-container {
+            max-width: 800px;
+            width: 100%;
+            margin: 0 auto;
+            color: #990011;
+        }
+
+        .formulario-container h1{
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 2.7rem;
+            font-weight: 400; /* Força peso normal no desktop */
+            line-height: 1.2;
+            margin: 0 0 30px 0;
+            color: #990011;
+        }
+        .formulario-container h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 2.0rem;
+            font-weight: 400; /* Força peso normal no desktop */
+            line-height: 1.2;
+            margin: 0 0 30px 0;
+            color: #990011;
+        }
+
+        .formulario-container iframe {
+            width: 100%;
+            height: 800px;
+            border: none;
+        }
+
+        /* Configurações Responsivas */
+        @media (max-width: 600px) {
+            .banner-texto h1 { font-size: 7.8vw; margin: 2px 0; } 
+            .banner-texto p { font-size: 4.8vw; } 
+            .banner-texto .nome-assinatura { font-size: 4.2vw; margin-top: 2px !important; } 
+            .secao-convite { padding: 60px 20px; }
+            .container-texto-vertical { gap: 30px; }
+            
+            /* Ajuste unificado com font-weight normal garantido */
+            .container-texto-vertical h2, 
+            .formulario-container h1 { 
+                font-size: 1.5rem !important; 
+                line-height: 1.4 !important; 
+                font-weight: 400 !important; /* Remove qualquer negrito nativo do h1/h2 */
+                margin-bottom: 20px;
+            } 
+            .formulario-container h2 { 
+                font-size: 1.2rem !important; 
+                line-height: 1.4 !important; 
+                font-weight: 400 !important; /* Remove qualquer negrito nativo do h1/h2 */
+                margin-bottom: 20px;
+            }
+            
+            .texto-principal-grande { font-size: 1.3rem; line-height: 1.4; font-weight: 400; }
+            .secao .grid-duplo h3 { font-size: 1.2rem; font-weight: 400; }
+            .rotulo-superior { font-size: 1.2rem; margin-bottom: 10px; font-weight: 400; }
+            .grid-duplo { flex-direction: column; gap: 60px; }
+            .secao { padding: 60px 5%; }
+            .mapa-container { margin-top: 15px; }
+            .mapa-container iframe { height: 220px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="banner-container">
+        <img src="banner.png" alt="Banner Rosangela" class="banner-img">
+        <div class="banner-texto">
+            <p>- 05/09/2026 -</p>
+            <h1>Meus 60 anos!</h1>
+            <p class="nome-assinatura">Rosangela Coelho Rodrigues</p>
+        </div>
+    </section>
+
+    <section class="secao-convite">
+        <div class="container-texto-vertical">
+            <div><h2>Há momentos na vida que merecem ser celebrados de uma forma especial.</h2></div>
+            <div><h2>Uma trajetória construída por histórias, conquistas, aprendizados e pessoas queridas merece uma grande celebração.</h2></div>
+            <div><h2>Com muita alegria, convido você para brindar comigo a chegada dos meus 60 anos e compartilhar uma noite inesquecível repleta de alegrias, emoções e boas lembranças.</h2></div>
+        </div>
+    </section>
+
+    <section class="secao" id="local">
+        <div class="grid-duplo">
+            <div>
+                <div class="rotulo-superior">Quando</div>
+                <h2 class="texto-principal-grande">Sábado, 05 de Setembro de 2026</h2>
+                <h3>Recepção: 19h</h3>
+            </div>
+            <div>
+                <div class="rotulo-superior">Onde</div>
+                <h2 class="texto-principal-grande">R. José Nicolau do Nascimento, 257</h2>
+                <h2 class="texto-principal-grande">Benfica, Juiz de fora</h2>
+                <div class="mapa-container">
+                   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3707.4646212352886!2d-43.445122883464705!3d-21.684674313694885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x989f8b0d2e94f3%3A0xffd5ce239fd82ab1!2sBuffet%20Pricila%20Almeida!5e0!3m2!1spt-BR!2sbr!4v1784559359776!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao-formulario">
+        <div class="formulario-container">
+            <h1>Espero você comigo neste dia especial.</h1>
+            <h2>Sua presença tornará este momento ainda mais significativo. Por favor, confirme se poderá comparecer através do formulário abaixo até o dia 24/08/2026.</h2>
+        </div>
+        <div class="formulario-container" style="overflow: hidden; height: 1000px; position: relative;">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeOfqwvfnql46zI1KDIyJBNvdLlJcmMOgNWWMlw1rb8yjHjZg/viewform?embedded=true" 
+                    style="position: absolute; top: 0px; left: 0; width: 100%; height: 1500px; border: none;">
+            </iframe>
+        </div>
+    </section>
+    
+</body>
+</html>
